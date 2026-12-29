@@ -9,6 +9,10 @@ void Market::post_turn(int population, int wages)
     // Nothing to do to the markets.
     if (!(Globals->VARIABLE_ECONOMY)) return;
 
+    // If item is invalid (NO_ITEM).
+    if ( item <= -1 ) { 
+        return;
+    }
     //
     // Unlimited, unchanging market.
     //
