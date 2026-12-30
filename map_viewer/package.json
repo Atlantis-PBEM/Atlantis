@@ -1,6 +1,6 @@
 {
   "name": "map",
-  "packageManager": "yarn@4.9.1",
+  "packageManager": "yarn@4.19.0",
   "version": "1.0.0",
   "license": "MIT",
   "scripts": {
@@ -11,6 +11,8 @@
     "@types/color": "^4.2.0",
     "alpinejs": "^3.14.9",
     "color": "^5.0.0",
+    "corepack": "^0.37.0",
+    "package.json": "^2.0.1",
     "parcel": "^2.16.4",
     "rainbowvis.js": "^1.1.1"
   },
